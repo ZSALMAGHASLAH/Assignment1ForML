@@ -88,7 +88,7 @@ It is well-suited for Exploratory Data Analysis (EDA) and machine learning tasks
 ## Key Findings from EDA
 
 - **Sales are heavily right-skewed**: Most games sell under 0.5 million copies; a few blockbusters (e.g., GTA V) sell over 20 million
-- **Top genre by sales**: Action and Shooter
+- **Top genre by sales**: Sports, Action and Shooter
 - **Largest market**: North America dominates regional sales
 - **Peak era**: Game releases and total sales peaked in the mid-2000s to early 2010s
 - **Critic score vs Sales**: Weak positive correlation — a high review score does not guarantee commercial success
